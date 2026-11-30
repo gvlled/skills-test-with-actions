@@ -67,4 +67,17 @@ def test_get_nth_fibonacci_ten():
     result = get_nth_fibonacci(n)
 
     # Assert
-    assert result == 89
+    assert result == 55
+
+
+
+def test_area_of_circle_negative_radius():
+    radius = -1
+    with pytest.raises(ValueError):
+        area_of_circle(radius)
+
+
+def test_get_nth_fibonacci_negative():
+    n = -1
+    with pytest.raises(ValueError):
+        get_nth_fibonacci(n)
